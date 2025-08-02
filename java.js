@@ -135,7 +135,7 @@ btn[1].addEventListener('click',(e)=>{
 console.log(finalH,finalM,finalS)
   setTimeout(()=>{
         audio.play()
-    },1000*finalH*finalM*finalS)
+    },1000*(finalH+finalM+finalS))
 
 
 
@@ -144,4 +144,5 @@ console.log(finalH,finalM,finalS)
 btn[2].addEventListener('click',(e)=>{
     e.stopPropagation();
     audio.pause()
+
 })
